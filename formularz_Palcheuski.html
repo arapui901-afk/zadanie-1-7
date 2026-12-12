@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Formularz ucznia</title>
+
+<style>
+body {
+    background-color: white;
+    font-family: Arial;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+h4 {
+    text-align: center;
+    margin-top: 0;
+}
+
+form {
+    width: 700px;
+    margin: auto;
+}
+
+.gora {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lewa, .srodek, .prawa {
+    width: 32%;
+}
+
+input[type="text"] {
+    width: 120px;
+    margin-bottom: 8px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    margin: 5px;
+}
+
+select {
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 680px;
+    height: 115px;
+}
+
+.przyciski {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    padding: 8px 20px;
+    margin: 10px 90px;
+}
+
+.stopka {
+    text-align: right;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Formularz</h1>
+<h4>Podaj swoje dane</h4>
+
+<form>
+
+<div class="gora">
+
+<div class="lewa">
+
+Imię: <input type="text"><br>
+Nazwisko: <input type="text"><br>
+Klasa: <input type="text"><br>
+Grupa: <input type="text"><br><br>
+
+<p>Czy lubisz programować?</p>
+
+<input type="radio" name="programowanie"> Tak<br>
+<input type="radio" name="programowanie"> Nie<br>
+<input type="radio" name="programowanie"> Nie wiem
+
+</div>
+
+<div class="srodek">
+
+Podaj datę urodzenia<br>
+<input type="date"><br><br>
+
+Podaj godzinę<br>
+<input type="time"><br>
+
+</div>
+
+<div class="prawa">
+
+Wybierz przedmiot<br>
+
+<select>
+<option>Informatyka</option>
+<option>Matematyka</option>
+<option>Polski</option>
+<option>Angielski</option>
+</select>
+
+<br>
+
+Zaznacz zainteresowania<br>
+
+<input type="checkbox"> Sport<br>
+<input type="checkbox"> Muzyka<br>
+<input type="checkbox"> Gry<br><br>
+
+Wybierz kolor<br>
+
+<input type="radio" name="kolor"> Czerwony<br>
+<input type="radio" name="kolor"> Niebieski<br>
+<input type="radio" name="kolor"> Zielony
+
+</div>
+
+</div>
+
+<br>
+
+Dodatkowe informacje<br>
+
+<textarea></textarea>
+
+<div class="przyciski">
+
+<button type="reset">Reset</button>
+<button type="submit">Wyślij</button>
+
+</div>
+
+<div class="stopka">
+Palcheuski Arseni 2F
+</div>
+
+</form>
+
+</body>
+</html>
